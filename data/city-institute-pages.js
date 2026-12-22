@@ -607,7 +607,7 @@ module.exports = [
     "description": "IMS Mumbai CAT contacts, Andheri SV Road location, exam-specific centre distinctions, mentoring and mock-package checks.",
     "answer": "IMS has Mumbai classroom centres alongside online and test-series options. Shortlist a reachable branch and compare the teaching roster, mentoring access and exact mock package before choosing a course.",
     "body": [
-      "Official sources reviewed on 20 October 2026. Features and support promises are provider disclosures, not independently tested delivery. Current seats, assigned teachers and final quotations require confirmation."
+      "Programme-year details rechecked on 22 December 2026. Centre and faculty research below was last reviewed on 20 October 2026; reconfirm the assigned venue and teachers. Provider promises are not independently tested delivery."
     ],
     "sections": [
       {
@@ -669,8 +669,9 @@ module.exports = [
         "id": "courses",
         "heading": "CAT programmes and mock-test breakdown",
         "paragraphs": [
-          "The Mumbai campaign still labels its main programme CAT 2026. It advertises 300+ teaching hours, 150 video hours and 110+ mocks: 40+ SimCATs plus 70 other-management-admission tests. Five individual online mentoring sessions and GDPI appear in the main offer.",
-          "A separate SimCAT 2026 card lists 16 proctored and 25 take-home tests. This is a product-specific disclosure, not an additional allocation to add to every course. Ask which inventory your purchase unlocks and what teaching remains after enrolment."
+          "The Mumbai campaign now labels its main programme CAT 2027. It advertises 300+ teaching hours, 150 video hours and 110+ mocks: 40+ SimCATs plus 70 other-management-admission tests. Five individual online mentoring sessions and GDPI appear in the main offer.",
+          "A separate SimCAT 2026 card lists 16 proctored and 25 take-home tests. This is a product-specific disclosure, not an additional allocation to add to every course. Ask which inventory your purchase unlocks and what teaching remains after enrolment.",
+          "The live and E-CATAPULT self-learning offers now also target 2027, while the separate SimCAT cards retain 2026 labels. Do not assume those test-series cards specify the 2027 entitlement. The live plan describes roughly 30 minutes of preparation, two hours live and 1.5 hours of follow-up per class; budget for the whole workload."
         ],
         "links": [
           [
@@ -698,7 +699,7 @@ module.exports = [
         "heading": "Fees and details still to confirm",
         "paragraphs": [
           "A final branch-specific classroom fee, dated new intake and available seat were not established. Obtain the target exam year, taxes, books, recording expiry and support entitlement in one written quote.",
-          "If considering a later exam cycle, request its actual specification rather than assuming this CAT 2026 campaign describes it. Ask how many mentor appointments are included, who conducts them and how far ahead they must be booked."
+          "For a 2027 purchase, obtain the mock-test release calendar and access expiry in writing because the campaign mixes teaching and test-series years. Confirm how mentor appointments are booked and which GDPI support is included."
         ],
         "links": []
       },
@@ -745,7 +746,7 @@ module.exports = [
         "a": "The city directory labels Andheri SV Road at Madhaveshwar CHS for CAT. The campaign has conflicting east/west wording for a different address, so confirm the actual batch venue directly."
       }
     ],
-    "updated": "2026-10-20",
+    "updated": "2026-12-22",
     "verifiedResearch": true
   },
   {
@@ -4334,11 +4335,11 @@ module.exports = [
     "title": "FundaMakers Mumbai: Thane CAT Centre and Course Details",
     "section": "Mumbai CAT coaching research",
     "description": "Review FundaMakers Thane contact, CAT 2026 displayed fee, advertised timetable, catch-up options and conflicting batch-size claims.",
-    "answer": "FundaMakers’ Mumbai page lists a Thane West centre and a hybrid CAT 2026 course. Its displayed price needs a fresh written quote because the page also retains older course material.",
-    "updated": "2026-10-29",
+    "answer": "FundaMakers lists a Thane West centre. Its enquiry form accepts CAT 2027 and 2028, but the displayed classroom card still says CAT 26. Obtain a year-specific written quote before treating the older price and validity as applicable.",
+    "updated": "2026-12-22",
     "verifiedResearch": true,
     "body": [
-      "Official sources reviewed on 29 October 2026. Advertised features are provider disclosures; current seats, teachers and service quality have not been independently verified."
+      "Course-year and contact details rechecked on 22 December 2026. Advertised features remain provider disclosures; current seats, teachers and delivery quality are not independently verified."
     ],
     "sections": [
       {
@@ -4363,7 +4364,8 @@ module.exports = [
         "heading": "Advertised CAT 2026 package",
         "paragraphs": [
           "The CAT 26 card displays ₹95,000, validity through 31 March 2027, hybrid teaching, five-day classroom sessions, 225+ topic tests, 80+ mocks, mentoring and PI/WAT support. Tax treatment and the CAT-only mock split are not established.",
-          "The page advertises five-day classes from 5–7 pm, weekend options, recordings and live-link catch-up. No dated intake timetable was established; confirm which arrangement your batch actually uses."
+          "The page advertises five-day classes from 5–7 pm, weekend options, recordings and live-link catch-up. No dated intake timetable was established; confirm which arrangement your batch actually uses.",
+          "The enquiry form now offers CAT 2027 and CAT 2028. This does not establish a new batch start or transfer the CAT 26 price and March 2027 expiry to a later course. Ask for the target year, full teaching calendar, fee inclusions and access end date together."
         ],
         "links": [
           [
@@ -4386,7 +4388,7 @@ module.exports = [
         "heading": "Our assessment: evaluate the Thane routine",
         "paragraphs": [
           "This is a local option to investigate if Patlipada is practical for your weekly routine and you need access to both classroom teaching and remote catch-up. Include travel at class hours when comparing it with central Mumbai providers.",
-          "For an October enrolment, ask how much live teaching remains and what you would need to recover independently. A course with a long advertised syllabus cannot automatically deliver the whole sequence again before your exam.",
+          "For a December enquiry, distinguish a new preparation cycle from support attached to an older course. Ask which live classes are still scheduled and whether interview preparation is a separate purchase; an old card is not proof of a fresh full-course intake.",
           "Meet the assigned teachers for all three CAT sections. Request a sample mock review and a realistic plan for your weakest area. If you already have teaching elsewhere, establish whether the support solves an unmet need before paying for another full programme."
         ],
         "links": []
