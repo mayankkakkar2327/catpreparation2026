@@ -4428,13 +4428,12 @@ module.exports = [
     "slug": "cat-coaching/hyderabad/abhyaas",
     "title": "Abhyaas Hyderabad: CAT Courses, Fees and Centre Contacts",
     "section": "Hyderabad CAT coaching research",
-    "description": "Abhyaas Hyderabad CAT contacts, past advertised intake date, classroom versus self-paced inclusions and current fee checks.",
-    "answer": "Abhyaas lists CAT centres in Kukatpally and Secunderabad. Its reviewed page shows a 24 October 2026 intake date, now in the past; a fresh joining date and current availability require direct confirmation.",
-    "updated": "2026-10-30",
+    "description": "Abhyaas Hyderabad CAT 2027 launch status, closed older intake, self-paced ₹9,999 displayed offer and classroom package differences.",
+    "answer": "Abhyaas lists Hyderabad CAT centres and a CAT 2027 Comprehensive package, but its 2027 batch panel still says launching soon. The older CAT 2026 intake is marked closed; confirm a dated new start before paying.",
+    "updated": "2026-12-23",
     "verifiedResearch": true,
     "body": [
-      "Official sources reviewed on 30 October 2026. Published features are provider disclosures; seats, assigned teachers and outcomes have not been independently verified.",
-      "The Abhyaas course page was available through the indexed source; a direct automated fetch returned 403. The dated row is reported as published information, not live seat verification."
+      "Course information rechecked on 23 December 2026 against official sources. Published features are provider disclosures, not independently tested delivery. Branch and faculty details retain their earlier verification unless explicitly rechecked; confirm your assigned teachers and venue."
     ],
     "sections": [
       {
@@ -4474,8 +4473,8 @@ module.exports = [
         "heading": "Published course and price distinctions",
         "paragraphs": [
           "The CAT 2026 Extensive table advertises ₹29,999 alongside ₹39,999, 400+ hours, 30+ CAT and 10+ non-CAT mocks, printed material and GDPI. The 2027 Comprehensive table shows ₹59,999 alongside ₹69,999, 500+ hours, 35+ CAT and 15+ non-CAT mocks. Confirm tax and offer validity.",
-          "The reviewed batch row names CAT 2026 Extensive Classroom on 24 October, weekends, 5–7 PM. That date has passed. It does not confirm a new opening or late-entry seat. The 2027 section says launching soon; a programme price is not a launch date.",
-          "The self-paced column lists ₹19,999, e-books and 10+ CAT plus 10+ non-CAT mocks, but no live classroom hours or GDPI. It is a different purchase from the classroom packages, not a cheaper version with identical support."
+          "The current page displays a CAT 2026 classroom row dated 16 December 2025, marked closed, with weekend 5–7 PM timing. This replaces the October date in our earlier review. It is historical information, not an available intake. The CAT 2027 panel still says launching soon.",
+          "The self-paced option now displays ₹9,999 alongside ₹19,999. It lists e-books and 10+ CAT plus 10+ non-CAT mocks, with no live classroom hours or GDPI. Confirm taxes, target year and access expiry; this is not the same support package as classroom teaching."
         ],
         "links": [
           [
@@ -4495,10 +4494,10 @@ module.exports = [
       },
       {
         "id": "fit",
-        "heading": "Our assessment: investigate the late-intake plan",
+        "heading": "Our assessment: verify a new-cycle study plan",
         "paragraphs": [
           "Consider a demo if the local centre fits your routine and you want scheduled teaching. Bring a recent mock or a few questions you struggled with, and ask which parts of the course address those gaps.",
-          "For an October start, distinguish revision support from first-time concept teaching. Ask what you would need to complete before the first class and how a mentor checks that work. Compare a written plan with the independent practice time you can protect."
+          "For a new preparation cycle, ask for the sequence of concept teaching, practice and revision. Compare the weekly independent study required with the time you can reliably protect."
         ],
         "links": []
       },
@@ -4507,7 +4506,7 @@ module.exports = [
         "heading": "Match the intake to the year you intend to take CAT",
         "paragraphs": [
           "Do not choose a batch solely because its date is close. Ask the counsellor to write the target exam year beside the start date, expected end of concept teaching and revision plan.",
-          "For late entry to the advertised October batch, ask whether it actually began, what has already been taught and how missed work is recovered. Request a dated catch-up plan before paying. For CAT 2027, request a confirmed launch date and terms if that date changes."
+          "The old intake is marked closed. For CAT 2027, obtain a confirmed launch date, assigned venue and terms if the start date changes."
         ],
         "links": []
       },
@@ -4538,7 +4537,7 @@ module.exports = [
       },
       {
         "q": "Is a CAT 2027 classroom start date confirmed?",
-        "a": "No. The reviewed batch section says launching soon. The dated 24 October row is labelled CAT 2026."
+        "a": "No. The current CAT 2027 panel says launching soon; the older CAT 2026 row is marked closed."
       }
     ]
   },
@@ -4546,12 +4545,12 @@ module.exports = [
     "slug": "cat-coaching/hyderabad/ims",
     "title": "IMS Hyderabad: CAT Centres, Faculty and Course Checks",
     "section": "Hyderabad CAT coaching research",
-    "description": "Compare IMS Hyderabad centres, CATapult Live study workload, mentoring allowance and unresolved fees and intake dates.",
+    "description": "IMS Hyderabad CAT 2027 teaching, mixed-year SimCAT cards, local centres and written fee and intake checks.",
     "answer": "IMS publishes Hyderabad CAT centres and several preparation formats. Compare the selected branch and course specification, including which mocks are CAT tests and how much teaching remains.",
-    "updated": "2026-10-30",
+    "updated": "2026-12-23",
     "verifiedResearch": true,
     "body": [
-      "Official sources reviewed on 30 October 2026. Published features are provider disclosures; seats, assigned teachers and outcomes have not been independently verified."
+      "Course information rechecked on 23 December 2026 against official sources. Published features are provider disclosures, not independently tested delivery. Branch and faculty details retain their earlier verification unless explicitly rechecked; confirm your assigned teachers and venue."
     ],
     "sections": [
       {
@@ -4608,9 +4607,9 @@ module.exports = [
         "id": "course",
         "heading": "Course scope and mock split",
         "paragraphs": [
-          "The Hyderabad campaign lists classroom, live-online, self-learning and test-series options. Its CAT 2026 block advertises 300+ teaching hours, 150 hours of videos and 110+ mocks split into 40+ SimCATs and 70 other-management-admission tests. It specifies five individual online mentoring sessions; confirm whether this allowance applies to your package.",
+          "The Hyderabad campaign lists classroom, live-online, self-learning and test-series options. Its CAT 2027 block advertises 300+ teaching hours, 150 hours of videos and 110+ mocks split into 40+ SimCATs and 70 other-management-admission tests. It specifies five individual online mentoring sessions; confirm whether this allowance applies to your package.",
           "CATapult Live separately describes 50 live classes plus workshops. Each class carries roughly 30 minutes of preparation, two live hours and 1.5 hours of follow-up video work: about four hours before additional practice. This is an advertised course design, not a confirmed remaining calendar.",
-          "The E-CATapult section has a 2026 heading but refers to CAT 2025 in its description. Request the exact exam year and access expiry rather than relying on the heading alone."
+          "The live and E-CATapult teaching sections now target CAT 2027. Separate SimCAT cards still carry 2026 labels. Confirm the 2027 mock inventory and release schedule rather than assuming the older test-series specification applies."
         ],
         "links": [
           [
@@ -4624,7 +4623,7 @@ module.exports = [
         "heading": "Unverified fees and intake dates",
         "paragraphs": [
           "A current local classroom quotation and dated next intake were not established. Request the exam year, start date, remaining teaching, tax-inclusive fee, books, test inventory, mentoring allocation, recordings and expiry in writing.",
-          "For CAT 2026, distinguish lessons still to be taught from an archive of earlier teaching. Ask how your strongest and weakest sections affect the recommended package rather than automatically buying the longest course."
+          "For a 2027 enrolment, request the actual start date and syllabus calendar. A revised programme year does not confirm a dated local intake or an available seat."
         ],
         "links": []
       },
@@ -4676,12 +4675,12 @@ module.exports = [
     "slug": "blog/best-cat-coaching-in-hyderabad",
     "title": "Best CAT Coaching in Hyderabad: Classroom and Online Options",
     "section": "Hyderabad CAT coaching research",
-    "description": "Compare five Hyderabad CAT options with updated Cracku prices, IMS study workload and Abhyaas past-intake checks.",
+    "description": "Compare five Hyderabad CAT providers: IMS 2027 programmes, Abhyaas closed intake, Cracku 2027 prices and classroom versus online checks.",
     "answer": "Compare Abhyaas, Career Launcher, IMS and T.I.M.E. for Hyderabad classroom enquiries, and Cracku for online preparation from a provider with a Hyderabad office. Confirm the actual teaching mode and intake before paying.",
-    "updated": "2026-10-30",
+    "updated": "2026-12-23",
     "verifiedResearch": true,
     "body": [
-      "Official sources reviewed on 30 October 2026. Published features are provider disclosures; seats, assigned teachers and outcomes have not been independently verified."
+      "Official course and city sources rechecked on 23 December 2026. This refresh corrects programme years, prices and intake status. Current seats, teacher allocation and service quality are not independently verified. T.I.M.E.’s city page exposes limited readable detail, so its current local offer remains unconfirmed."
     ],
     "sections": [
       {
@@ -4709,25 +4708,25 @@ module.exports = [
             [
               "Abhyaas",
               "Local CAT centres",
-              "Past advertised intake; classroom versus self-paced",
-              "Fresh joining date and actual remaining lessons"
+              "Classroom versus self-paced support",
+              "2027 launch date; older intake closed"
             ],
             [
               "Career Launcher",
               "Madhapur contact corroborated",
               "Verify a bookable local batch",
-              "Public microsite has no product listed"
+              "Dated local intake and final classroom quote"
             ],
             [
               "Cracku",
               "Kondapur office; online CAT programme",
-              "Online schedule and updated price cards",
+              "2027 online cards versus older crash-course copy",
               "Final invoice and access expiry; no local classroom verified"
             ],
             [
               "IMS",
               "Official CAT centre directory",
-              "Live-class workload and mentoring allowance",
+              "2027 teaching versus 2026 test-series labels",
               "Dated intake and package-specific quotation"
             ],
             [
@@ -4743,8 +4742,8 @@ module.exports = [
         "id": "abhyaas",
         "heading": "Abhyaas: resolve the intake and package details",
         "paragraphs": [
-          "The reviewed page’s 24 October CAT 2026 intake date has passed. It does not establish a new joining date or a late-entry seat. Its 2027 batch section still says launching soon in the available source.",
-          "Our assessment: request a remaining calendar and catch-up plan. The self-paced option excludes live classroom hours and GDPI in the comparison table, so compare support as well as price. A direct automated fetch was blocked; availability has not been verified live."
+          "Abhyaas now marks the displayed CAT 2026 intake closed; the row is dated 16 December 2025. The CAT 2027 section still says launching soon. Do not interpret a priced programme as a confirmed new batch.",
+          "The self-paced card displays ₹9,999 alongside ₹19,999 and excludes live classroom teaching and GDPI. Our assessment: compare support and access expiry, then obtain a written 2027 start date before selecting a classroom package. The official page was directly accessible for this review."
         ],
         "links": [
           [
@@ -4761,8 +4760,8 @@ module.exports = [
         "id": "cl",
         "heading": "Career Launcher: evaluate the actual local batch",
         "paragraphs": [
-          "Career Launcher’s city page and Madhapur microsite agree on the detailed contact. The microsite lists no product under batch details and includes testimonials referring to other delivery contexts.",
-          "Our assessment: verify the current local teachers and actual intake. Neither an empty product panel nor a national testimonial settles whether a particular batch is suitable or available."
+          "The official city page continues to list Ameerpet, Himayathnagar, Kompally and Madhapur. It displays 36,500 and 39,500 on different product cards; neither is established here as the final local classroom invoice.",
+          "Our assessment: verify a dated local intake and assigned teachers. The previously reviewed Madhapur microsite had no batch product listed; that earlier observation is not a fresh availability check. The current city page alone does not confirm available seats."
         ],
         "links": [
           [
@@ -4780,8 +4779,8 @@ module.exports = [
         "heading": "Cracku: an online option with a Hyderabad office",
         "paragraphs": [
           "Cracku publishes a Kondapur office at Vamsiram Jyothi Granules and provides online CAT courses. Its site identifies Maruti Konduri and Sayali Kale in its teaching team. The office is not verified here as a student classroom.",
-          "The reviewed cards now display ₹4,999 for self-study, ₹6,999 for the live crash course and ₹11,999 with five printed books. These replace the amounts in our earlier review. They are displayed offers, not verified tax-inclusive invoices; confirm the chosen variant at checkout.",
-          "The course advertises weekday live sessions at 7:30 PM, mocks, sectionals, doubt support and video mentoring. Ask for the dated remaining calendar and access expiry. A relative banner saying the last batch starts today is not a durable start-date record.",
+          "The current page displays CAT 2027 Exclusive at ₹27,999 and Complete at ₹32,999; the latter describes CAT plus other MBA exams. These replace the older crash-course price cards in this guide. Confirm taxes, exact inclusions and the payable checkout total.",
+          "The page mixes 2027 course cards with older 2026 crash-course descriptions. Do not carry an old timetable, validity or mock allocation into a 2027 purchase. Obtain the dated live schedule, test inventory, mentoring entitlement and access expiry for the selected plan.",
           "Our assessment: consider a demo if you can study consistently online and want to avoid travel. Test the explanation and doubt process in your weakest section. Request a written price and feature list before choosing between similarly named cards."
         ],
         "links": [
@@ -4803,8 +4802,8 @@ module.exports = [
         "id": "ims",
         "heading": "IMS: separate mock volume from usable feedback",
         "paragraphs": [
-          "The CATapult Live description separates live classes from preparation and follow-up videos. Budget about four hours for the advertised class sequence before extra practice. The CAT 2026 block specifies five individual online mentoring sessions; confirm which package carries that allowance.",
-          "Our assessment: compare the full weekly workload with your study time. The self-learning section mixes a 2026 heading with a 2025 reference, so confirm the target year and expiry in writing."
+          "The CATapult Live description separates live classes from preparation and follow-up videos. Budget about four hours for the advertised class sequence before extra practice. The CAT 2027 block specifies five individual online mentoring sessions; confirm which package carries that allowance.",
+          "Our assessment: compare the full weekly workload with your available study time. Teaching and self-learning sections now say 2027, while separate SimCAT cards retain 2026 labels. Get the target-year test inventory and expiry in writing."
         ],
         "links": [
           [
