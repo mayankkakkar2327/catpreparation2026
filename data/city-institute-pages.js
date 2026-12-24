@@ -1278,10 +1278,10 @@ module.exports = [
     "slug": "cat-coaching/chennai/2iim",
     "title": "2IIM Chennai: CAT 2027 Batches, Fees and Centre Checks",
     "section": "Chennai CAT coaching research",
-    "description": "Check 2IIM Chennai November 2026 start dates for CAT 2027, Anna Nagar timings, classroom price and Adyar contact limitations.",
-    "answer": "2IIM advertises Chennai classroom CAT 2027 at ₹60,000 including GST, with dated Anna Nagar batches. Confirm the chosen venue, available seats and actual live timetable before payment.",
+    "description": "2IIM Chennai CAT 2027: December 27 weekend and January 4 weekday Anna Nagar intakes, ₹60,000 displayed price and venue checks.",
+    "answer": "2IIM advertises CAT 2027 Anna Nagar batches on 27 December 2026 and 4 January 2027 at a displayed ₹60,000. Confirm the chosen time slot, tax-inclusive invoice and available seat before payment.",
     "body": [
-      "Official sources reviewed on 1 November 2026. Programme descriptions are provider disclosures; current seats, teacher allocation and delivery quality have not been independently verified."
+      "Programme details rechecked on 24 December 2026. Published dates and features are provider disclosures; available seats and teacher allocation have not been independently verified. Older centre and faculty research is retained, so confirm the actual venue and assigned teachers."
     ],
     "sections": [
       {
@@ -1315,9 +1315,9 @@ module.exports = [
         "id": "pricing",
         "heading": "Dated Anna Nagar intakes and remaining uncertainties",
         "paragraphs": [
-          "The Chennai page now advertises CAT 2027 weekday classes starting 2 November 2026, 6:30–8:30 PM, and a weekend batch dated 1 November 2026, 9:30 AM–1:30 PM. Each shows ₹60,000. These replace the previously displayed October dates; confirm whether the weekend batch has begun and whether late entry is available.",
+          "The Chennai page now advertises an Anna Nagar weekend batch for 27 December 2026, 9:30 AM–1:30 PM, and weekday batches starting 4 January 2027 at either 9:30–11:30 AM or 6:30–8:30 PM. The tables display ₹60,000. These replace the November dates in our earlier review; verify that your selected batch will run and has a seat.",
           "The same page names Adyar and Anna Nagar but gives these dates under Anna Nagar. Do not apply them to Adyar. Call 9962648484 or the Anna Nagar contact 7603907861 to establish the classroom map pin, missed-session catch-up and exam year.",
-          "For CAT 2026, the Chennai page asks applicants to contact the team for batch details. A long-duration 2027 course and a current-cycle booster are different purchases. Get the actual remaining schedule and expiry in writing."
+          "The integrated CAT 2027 offer includes nine study-material books and post-CAT GDPI/WAT workshops with two individual sessions. Confirm the appointment process and whether additional interview practice is included in your written package."
         ],
         "links": [
           [
@@ -1332,7 +1332,7 @@ module.exports = [
         "paragraphs": [
           "This is worth shortlisting if you want to try recorded explanations before choosing a classroom routine. Watch a lesson in your weakest section, then attempt fresh questions without the solution. That gives more useful evidence about fit than a teacher’s advertised score.",
           "Ask for a section-wise roster and a demo with the person who will actually teach you. If you work full time, check whether the assigned homework can be completed between classes and whether recordings cover missed physical sessions.",
-          "For a late CAT 2026 intake, request a dated plan separating new teaching, revision and mock analysis. Do not assume a long-duration 2027 course can be compressed into the remaining 2026 calendar."
+          "Choose the morning, evening or weekend option using your whole study week, including travel and independent practice. Ask for the syllabus calendar, holiday arrangements and support if the planned start changes."
         ],
         "links": []
       },
@@ -1388,19 +1388,19 @@ module.exports = [
     ],
     "faqs": [
       {
-        "q": "Is ₹60,000 a verified CAT 2026 classroom fee?",
-        "a": "No. The reviewed main-site classroom card labels that offer CAT 2027, including GST. Obtain the correct exam-year quote."
+        "q": "What price is displayed for the CAT 2027 Chennai batches?",
+        "a": "The Anna Nagar tables display ₹60,000. Our earlier main-site review described GST as included; obtain a current invoice confirming taxes and all inclusions before paying."
       },
       {
         "q": "Does the recorded-content teacher necessarily teach my physical batch?",
         "a": "No. Ask for the assigned classroom roster and a demo before choosing a branch."
       },
       {
-        "q": "Are the October 2027-target batch dates for Adyar?",
-        "a": "The published dated table is under Anna Nagar. Confirm Adyar availability separately; dates and seats must not be inferred across branches."
+        "q": "Do the December and January dates apply to Adyar?",
+        "a": "The dated tables are under Anna Nagar. Confirm Adyar availability separately; do not infer dates or seats across branches."
       }
     ],
-    "updated": "2026-11-01",
+    "updated": "2026-12-24",
     "verifiedResearch": true
   },
   {
@@ -4903,12 +4903,12 @@ module.exports = [
     "slug": "cat-coaching/chennai/ims",
     "title": "IMS Chennai: CAT Centres, Courses and Fee Checks",
     "section": "Chennai CAT coaching research",
-    "description": "Compare IMS Chennai CAT locations, published mock breakdown, mentors and the batch details to confirm before enrolment.",
+    "description": "IMS Chennai CAT 2027 teaching, older SimCAT labels, study workload, local centre contacts and fee checks.",
     "answer": "IMS lists CAT centres in Adyar, Anna Nagar and T Nagar. Compare the specific branch timetable and written package: its advertised 110+ mocks include other MBA entrance exams.",
-    "updated": "2026-10-14",
+    "updated": "2026-12-24",
     "verifiedResearch": true,
     "body": [
-      "Official web sources reviewed on 14 October 2026. Provider disclosures establish advertised locations and products; current seats, allocated teachers and student outcomes have not been independently verified."
+      "Programme details rechecked on 24 December 2026. Published dates and features are provider disclosures; available seats and teacher allocation have not been independently verified. Older centre and faculty research is retained, so confirm the actual venue and assigned teachers."
     ],
     "sections": [
       {
@@ -4956,8 +4956,9 @@ module.exports = [
         "id": "course",
         "heading": "What the programme page advertises",
         "paragraphs": [
-          "IMS describes classroom, live online, self-learning and test-series options. Its CAT 2026 campaign lists 300+ teaching hours, 150 hours of video content and five individual online mentoring sessions. The 110+ mock total is split into 40+ SimCATs and 70 other-management-admission tests; it is not 110 CAT papers.",
-          "The self-learning description retains a CAT 2025 reference under a 2026 heading. Ask for the actual exam-year package, access expiry and current inventory. These figures describe advertised packages, not the teaching remaining after an October enrolment."
+          "IMS describes classroom, live online, self-learning and test-series options. Its CAT 2027 campaign lists 300+ teaching hours, 150 hours of video content and five individual online mentoring sessions. The 110+ mock total is split into 40+ SimCATs and 70 other-management-admission tests; it is not 110 CAT papers.",
+          "The teaching and E-CATapult self-learning sections now consistently target CAT 2027. Separate SimCAT product cards retain 2026 labels. Confirm the test inventory, release schedule and access expiry supplied with a 2027 purchase rather than transferring an older card’s specification.",
+          "The live programme describes approximately 30 minutes of preparation, a two-hour live class and 1.5 hours of follow-up videos per class. Allow about four hours for that sequence before extra practice; this is the advertised design, not a confirmed local timetable."
         ],
         "links": [
           [
