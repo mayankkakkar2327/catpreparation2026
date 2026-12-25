@@ -1500,22 +1500,21 @@ module.exports = [
   },
   {
     "slug": "blog/best-cat-coaching-in-chennai",
-    "title": "Best CAT Coaching in Chennai: Five Institutes Compared",
+    "title": "Best CAT Coaching in Chennai for 2027 | Fees and Batch Dates",
     "section": "Chennai CAT coaching research",
-    "description": "Compare 2IIM, Career Launcher, GradSquare, IMS and T.I.M.E. in Chennai, with current source checks, fee distinctions and local batch caveats.",
-    "answer": "Shortlist 2IIM, Career Launcher, GradSquare, IMS and T.I.M.E. by your commute, actual teachers and remaining study needs. The evidence supports a comparison, not a universal winner; Career Launcher’s current local CAT intake remains unresolved.",
-    "updated": "2026-10-14",
+    "description": "Compare five Chennai CAT options, including 2IIM Anna Nagar start dates, GradSquare fees with GST and verified local enquiry points.",
+    "answer": "For a dated Anna Nagar intake, 2IIM advertises 27 December and 4 January starts. GradSquare publishes classroom and online fees. Compare IMS and T.I.M.E. for nearby centres and verify CAT availability directly at Career Launcher Alwarpet.",
+    "updated": "2026-12-25",
     "verifiedResearch": true,
     "body": [
-      "Official web sources reviewed on 14 October 2026. Provider disclosures establish advertised locations and products; current seats, allocated teachers and student outcomes have not been independently verified."
+      "Official sources checked on 25 December 2026. Institutes describe their own offers. Confirm the final invoice, assigned teachers and available seats with the centre."
     ],
     "sections": [
       {
         "id": "method",
         "heading": "How this shortlist was selected",
         "paragraphs": [
-          "These five distinct brands have official Chennai location or city-network evidence and CAT-related information. They appear alphabetically, without numerical rankings. We assessed local presence, delivery, price disclosure and unresolved enrolment details; we did not independently test teaching or audit results.",
-          "This updates the existing Chennai guide with current source checks, two new detailed profiles, a revised GradSquare price and clearer batch limitations. A source review date does not guarantee seat availability."
+          "We selected five distinct providers with official local listings and CAT course information. We compared travel, teaching format, test coverage, feedback and price disclosures. The table is alphabetical. No result claims or testimonials determined the selection."
         ],
         "links": [
           [
@@ -1540,8 +1539,8 @@ module.exports = [
             [
               "2IIM",
               "Adyar contact; current Anna Nagar programme",
-              "₹60,000 displayed for CAT 2027; tax needs confirmation",
-              "Do not confuse 2027 intake with CAT 2026 revision"
+              "₹60,000 displayed",
+              "Check the morning, evening or weekend slot"
             ],
             [
               "Career Launcher",
@@ -1552,8 +1551,8 @@ module.exports = [
             [
               "GradSquare",
               "Nungambakkam and Tambaram contacts",
-              "CAT 2026 ₹40,000 +18% GST; calculated ₹47,200",
-              "Confirm offer and remaining live hours"
+              "₹55,000 plus GST for 2027",
+              "Confirm ₹64,900 calculated total and teaching mode"
             ],
             [
               "IMS",
@@ -1563,7 +1562,7 @@ module.exports = [
             ],
             [
               "T.I.M.E.",
-              "Official Chennai city-network page",
+              "Anna Nagar and Tambaram",
               "Current branch package not established",
               "Obtain precise venue, timetable and fee"
             ]
@@ -1572,10 +1571,9 @@ module.exports = [
       },
       {
         "id": "2iim",
-        "heading": "2IIM: separate current intake from historical pricing",
+        "heading": "2IIM Anna Nagar weekday and weekend timings",
         "paragraphs": [
-          "The current Chennai page advertises Anna Nagar CAT 2027 batches beginning 18 October 2026 (weekend, 9:30 AM–1:30 PM) and 20 October (weekday, 6:30–8:30 PM), displaying ₹60,000. Tax treatment and seats need confirmation. It describes classroom/online resources, books, mocks and interview support.",
-          "The Adyar contact page remains available at 9962648484, but the dated new intake is Anna Nagar. Our assessment: useful to enquire if you want an integrated classroom course; confirm the venue and exam year. Older pricing pages still mention CAT 2024 and should not be used as current quotes."
+          "The weekend course starts on 27 December 2026 from 9:30 am to 1:30 pm according to 2IIM. The 4 January 2027 weekday options run from 9:30 to 11:30 am or 6:30 to 8:30 pm. The ₹60,000 tables apply to Anna Nagar. Call 7603907861 to check places before travelling."
         ],
         "links": [
           [
@@ -1596,8 +1594,7 @@ module.exports = [
         "id": "career-launcher",
         "heading": "Career Launcher: resolve the local CAT availability mismatch",
         "paragraphs": [
-          "The CAT finder identifies Alwarpet, while its linked local page emphasises CLAT and IPM/BBA and displays no available batch product. Our assessment: an enquiry option with current CAT delivery unresolved, rather than a confirmed open intake.",
-          "Ask whether teaching is local, remote or at another venue, then obtain a dated schedule and itemised quote."
+          "The CAT directory lists 99 Dr Ranga Road, Alwarpet, on 7550330159. The branch page emphasises CLAT and IPMAT. Ask for a dated CAT timetable before adding this centre to your commute plan."
         ],
         "links": [
           [
@@ -1618,7 +1615,7 @@ module.exports = [
         "id": "gradsquare",
         "heading": "GradSquare: compare the quoted course with the timetable",
         "paragraphs": [
-          "The displayed CAT 2026 price is ₹40,000 before 18% GST. Our assessment: enquire if Nungambakkam or Tambaram suits your routine, then test the mock-feedback process. Conflicting 200+/300+ hour descriptions mean the exact remaining teaching plan needs confirmation."
+          "GradSquare lists ₹55,000 before 18% GST for either CAT 2027 classroom or online coaching. That works out to ₹64,900. Both cards advertise over 300 live hours. If you can reach Nungambakkam or Tambaram, try a class and ask whether you can shift online when you miss one."
         ],
         "links": [
           [
@@ -1635,16 +1632,12 @@ module.exports = [
         "id": "ims",
         "heading": "IMS: compare branch and mock scope",
         "paragraphs": [
-          "IMS lists CAT locations in Adyar, Anna Nagar and T Nagar. Our assessment: trial the actual branch teacher and commute. Its campaign combines SimCATs with other-exam mocks; ask for the CAT-only inventory and feedback schedule. Current local fees and a dated new intake were not established."
+          "IMS lists Adyar, Anna Nagar and T Nagar. For Adyar, call 9500122125 and ask which classes are held on L.B. Road. If you already own a test series, ask how many individual mock reviews come with the course."
         ],
         "links": [
           [
             "Official city page",
             "https://www.imsindia.com/center/chennai/"
-          ],
-          [
-            "Programme campaign",
-            "https://www.imsindia.com/campaign/cat-coaching-chennai.html"
           ],
           [
             "Detailed IMS profile",
@@ -1656,13 +1649,12 @@ module.exports = [
         "id": "time",
         "heading": "T.I.M.E.: city presence is a starting point",
         "paragraphs": [
-          "The official Chennai page describes a network serving Anna Nagar, Nungambakkam, Tambaram and Velachery, with classroom/online teaching, mocks and doubts. A current branch-specific fee, teacher list and dated intake were not established from the accessible page.",
-          "Our assessment: request the precise teaching venue and a written current package before arranging a demo. Do not substitute a national test-series price for a local classroom quote."
+          "T.I.M.E. lists F-32, Second Avenue in Anna Nagar and Duraisamy Reddy Street in Tambaram. Compare the return journey with your nearest alternative after an evening class. The branch fee and open seats need direct confirmation."
         ],
         "links": [
           [
-            "Official Chennai city page",
-            "https://time4education.com/Chennai/"
+            "Official city directory",
+            "https://time4education.com/Chennai/Chennai"
           ],
           [
             "National T.I.M.E. research",
@@ -1674,9 +1666,7 @@ module.exports = [
         "id": "choose",
         "heading": "Choose for your current preparation stage",
         "paragraphs": [
-          "For CAT 2026 revision, ask what feedback and live work remain after you join. For a longer CAT 2027 course, examine the weekly calendar and planned syllabus coverage. These purchases should not be compared solely by their headline prices.",
-          "At each demo, try an unseen question after the explanation. Ask how doubts are resolved between classes and who reviews a weak mock. Trial the outward and return journey at class time; include extra visits for doubts when calculating your weekly commitment.",
-          "Request the same written fields from each shortlist: exam year, delivery mode, teachers, remaining live sessions, recordings, books, full CAT tests, other-exam tests, mentoring, interview support, expiry, tax and cancellation terms."
+          "A four-hour weekend block can reduce trips for commuters, while a two-hour weekday session may suit someone who prefers shorter lessons. Check how many days you attend each week and where doubt sessions happen before adding up travel time."
         ],
         "links": []
       },
@@ -1710,8 +1700,8 @@ module.exports = [
         "a": "No such claim is made. Career Launcher’s local CAT intake is unresolved, and current seats must be confirmed for every provider."
       },
       {
-        "q": "Can the displayed fees be directly compared?",
-        "a": "No. The 2IIM figure is for CAT 2027, while the GradSquare figure is a CAT 2026 offer. Obtain comparable exam-year packages with tax and access terms."
+        "q": "How do the 2IIM and GradSquare prices compare?",
+        "a": "GradSquare’s calculated ₹64,900 is ₹4,900 above 2IIM’s displayed ₹60,000. Confirm taxes, books and interview support on both quotes before treating that difference as your saving."
       }
     ]
   },
@@ -1850,10 +1840,10 @@ module.exports = [
     "slug": "cat-coaching/pune/career-launcher",
     "title": "Career Launcher Pune: CAT Courses, Centres and Fees",
     "section": "Pune CAT coaching research",
-    "description": "Compare Career Launcher Pune locations, displayed programme prices, test inclusions, teaching formats and questions for admissions.",
-    "answer": "Career Launcher lists Pune centres and classroom, live-online and hybrid preparation. Its page displays several product offers; those prices should not be treated as a final branch-specific classroom quotation.",
+    "description": "Career Launcher Pune CAT packages compared by mock tests, other MBA exams and interview practice, with FC Road and Kharadi contacts.",
+    "answer": "Career Launcher’s ₹36,500 and ₹39,500 offers each list 30 full CAT tests. The higher price adds preparation for other exams. A separate ₹79,999 offer explicitly includes four mock interviews.",
     "body": [
-      "Official web evidence reviewed on 23 October 2026. Programme details are provider disclosures. Current seats, assigned teachers and outcomes have not been independently verified."
+      "Official sources checked on 25 December 2026. Institutes describe their own offers. Confirm the final invoice, assigned teachers and available seats with the centre."
     ],
     "sections": [
       {
@@ -1896,15 +1886,39 @@ module.exports = [
         "id": "courses",
         "heading": "Course formats, mocks and displayed offers",
         "paragraphs": [
-          "The Pune page’s ₹36,500 card advertises 150+ live sessions, 30 CAT mocks, 45 sectionals, mentoring, printed material and Telegram doubts. The ₹39,500 card adds 70+ non-CAT sessions and 75+ non-CAT mocks. These are displayed offers, not verified branch-specific, tax-inclusive quotes.",
-          "Ask for the product name, exam year, format and final payable amount. Its Race to 99 inclusion requires registration; confirm eligibility and deadlines."
+          "The ₹3,000 step between the first two offers buys wider exam coverage. A student preparing only for CAT gets the same published number of full CAT tests on both cards. Both mention printed material, Telegram support and mandatory registration for Race to 99.",
+          "The ₹79,999 card includes personal interview, group discussion and writing preparation under PDP. Ask when interviews can be booked, who gives feedback and whether you need an interview call to qualify. Confirm the delivery mode, branch, exam year and taxes before treating any figure as a classroom quote."
         ],
         "links": [
           [
             "Official Pune CAT programmes and offers",
             "https://www.careerlauncher.com/pune/cat-coaching-pune/"
           ]
-        ]
+        ],
+        "table": {
+          "headers": [
+            "Displayed offer",
+            "CAT tests",
+            "What distinguishes it"
+          ],
+          "rows": [
+            [
+              "₹36,500",
+              "30 full, 45 sectional",
+              "150+ CAT sessions and 25+ mentoring sessions"
+            ],
+            [
+              "₹39,500",
+              "30 full, 45 sectional",
+              "70+ non-CAT sessions and 75+ full non-CAT mocks"
+            ],
+            [
+              "₹79,999",
+              "30 full, 45 sectional",
+              "82 full non-CAT mocks, four mock interviews and nine live PDP sessions"
+            ]
+          ]
+        }
       },
       {
         "id": "faculty",
@@ -1975,6 +1989,10 @@ module.exports = [
           [
             "Career Launcher national profile",
             "/cat-coaching/career-launcher/"
+          ],
+          [
+            "Compare five Pune providers",
+            "/blog/best-cat-coaching-in-pune/"
           ]
         ]
       }
@@ -1993,7 +2011,7 @@ module.exports = [
         "a": "Both official Pune pages list offices 611-A and 611-B, sixth floor, Kushal Wallstreet. Call 8484820200 before visiting."
       }
     ],
-    "updated": "2026-10-23",
+    "updated": "2026-12-25",
     "verifiedResearch": true
   },
   {
@@ -5390,12 +5408,12 @@ module.exports = [
     "slug": "cat-coaching/pune/eql",
     "title": "EQL Classes Pune: CAT Contact, Courses and Enrolment Checks",
     "section": "Pune CAT coaching research",
-    "description": "EQL Pune CAT contacts, time-allocation planning, post-exam preparation and package-specific support questions.",
-    "answer": "EQL Classes lists CAT classroom preparation near FC Road in Deccan Gymkhana, alongside online courses. Its public pages describe support and testing, but a current fee and dated CAT intake were not established.",
-    "updated": "2026-11-01",
+    "description": "EQL Classes Pune CAT classroom hours, FC Road contacts, mock tests, past papers and mentoring with Nayan Sir.",
+    "answer": "EQL advertises 500–750 classroom hours at its Pune programme and separates 31 CAT mocks from 30 past papers. Ask for the schedule for your exam year and a written fee quote.",
+    "updated": "2026-12-25",
     "verifiedResearch": true,
     "body": [
-      "Official web evidence reviewed on 1 November 2026. Advertised services are provider disclosures, not independently tested teaching outcomes. Current seats and assigned teachers require direct confirmation."
+      "Official sources checked on 25 December 2026. Institutes describe their own offers. Confirm the final invoice, assigned teachers and available seats with the centre."
     ],
     "sections": [
       {
@@ -5419,9 +5437,9 @@ module.exports = [
         "id": "course",
         "heading": "What EQL advertises",
         "paragraphs": [
-          "EQL’s CAT page describes classroom learning with digital access, sectional and full-length testing, mock analysis, doubts, mentoring and schedule support. It also describes group discussions, interviews and writing preparation. These are programme claims, not independently verified service levels.",
-          "The homepage distinguishes broader online Super courses from narrower capsule courses and links demo content for CAT, CET, NMAT, SNAP and XAT. Confirm whether your chosen package covers only CAT or other exams too.",
-          "EQL describes schedule planning through time-allocation matrices and tracking effort. It also advertises checkpoint plans for mock analysis, pre-exam experiments and exam-day execution. Ask to see a sample weekly plan and how it changes after a weak mock; no review frequency or response commitment is published here."
+          "EQL advertises 40–100 lecture hours a month and 500–750 hours overall. At the upper end that means roughly 25 hours a week over four weeks, before travel or homework. Ask for a typical month and a revision month to see how the workload changes.",
+          "The classroom page lists 31 CAT tests, 30 previous papers delivered as mocks and over 100 sectional tests. If you have solved past papers already, ask which years appear again. Use an unfamiliar paper to measure your pace.",
+          "EQL describes printed books, portal recordings by Nayan Sir, mock reviews and interview practice. Ask whether recordings cover missed classes and how to arrange an individual review."
         ],
         "links": [
           [
@@ -5431,6 +5449,10 @@ module.exports = [
           [
             "Formats and demos",
             "https://eqlclasses.com/"
+          ],
+          [
+            "Classroom course inclusions",
+            "https://eqlclasses.com/cat-classroom-course/"
           ]
         ]
       },
@@ -5438,8 +5460,8 @@ module.exports = [
         "id": "fees",
         "heading": "Undisclosed price and batch information",
         "paragraphs": [
-          "A current public classroom fee, dated intake, precise weekly timetable and exact included CAT mock count were not established from the reviewed pages. Request a written quote with taxes, books, portal access, recordings, mentoring, interview support and cancellation terms.",
-          "The homepage testimonials refer to Nayan Sir, but testimonials do not establish the current section-wise faculty roster. Ask who teaches QA, VARC and DILR, and attend a demo with those teachers."
+          "The classroom page identifies Nayan Sir among the lecturers and describes his mentoring role. Confirm the teacher for each section and the number of individual appointments.",
+          "The course description gives no confirmed next start, target-year calendar or final fee. Request the total with taxes, portal expiry, interview support and cancellation terms."
         ],
         "links": [
           [
@@ -5488,6 +5510,10 @@ module.exports = [
           [
             "Career Launcher Pune",
             "/cat-coaching/pune/career-launcher/"
+          ],
+          [
+            "Pune comparison",
+            "/blog/best-cat-coaching-in-pune/"
           ]
         ]
       }
@@ -5498,8 +5524,8 @@ module.exports = [
         "a": "No. The reviewed pages did not establish a current package-specific fee; obtain an itemised quote."
       },
       {
-        "q": "Is the exact mock-test count known?",
-        "a": "No. Sectional and full-length testing is advertised, but the current purchased inventory needs confirmation."
+        "q": "Are all 61 full-length papers new CAT mocks?",
+        "a": "EQL separates 31 CAT tests from 30 past CAT papers. Check for overlap with your previous practice."
       },
       {
         "q": "Does every CAT package include all post-exam services?",
@@ -5643,22 +5669,21 @@ module.exports = [
   },
   {
     "slug": "blog/best-cat-coaching-in-pune",
-    "title": "Best CAT Coaching in Pune: Five Institutes Compared",
+    "title": "Best CAT Coaching in Pune for 2027 | Five Institutes Compared",
     "section": "CAT coaching research",
-    "description": "Compare five Pune CAT institutes, corrected FC Road location, CAT 2027 versus 2026 offers, fee evidence, schedules and student fit.",
-    "answer": "Five Pune options to investigate are Career Launcher, EQL Classes, IMS, Tarkashastra and T.I.M.E. Choose by the actual teacher, remaining timetable, commute and written inclusions; the evidence does not establish a universal best institute.",
-    "updated": "2026-10-23",
+    "description": "Compare Pune CAT coaching by classroom workload, fresh mocks, past papers, interview practice and weekday availability across five providers.",
+    "answer": "For FC Road classes, compare EQL’s monthly workload with Career Launcher’s exam packages. IMS has several Pune locations. Tarkashastra offers weekday online study, while T.I.M.E. lists Kothrud and Wakad centres.",
+    "updated": "2026-12-25",
     "verifiedResearch": true,
     "body": [
-      "Official web evidence reviewed on 23 October 2026. Programme details are provider disclosures. Current seats, assigned teachers and outcomes have not been independently verified."
+      "Official sources checked on 25 December 2026. Institutes describe their own offers. Confirm the final invoice, assigned teachers and available seats with the centre."
     ],
     "sections": [
       {
         "id": "method",
         "heading": "How we selected these five",
         "paragraphs": [
-          "All five brands have official Pune location and CAT-course evidence. We compared delivery options, published package details and information gaps, counting each brand once. The order is alphabetical, not a quality ranking.",
-          "Sources were rechecked on 23 October 2026. This refresh corrects Career Launcher’s FC Road location and separates IMS’s CAT 2027 teaching from older-year product copy. T.I.M.E. location evidence remains an indexed official directory, not confirmation of today’s teaching venue."
+          "We selected five distinct providers with official local listings and CAT course information. We compared travel, teaching format, test coverage, feedback and price disclosures. The table is alphabetical. No result claims or testimonials determined the selection."
         ],
         "links": [
           [
@@ -5684,29 +5709,29 @@ module.exports = [
               "Career Launcher",
               "FC Road, Aundh, Kharadi, Wakad, PCMC, Undri",
               "Classroom, online and hybrid",
-              "Get the branch-specific timetable and quote"
+              "Which other exams and interviews are included?"
             ],
             [
               "EQL Classes",
               "FC Road, Deccan Gymkhana",
               "Classroom and online",
-              "Check actual teachers and mock-feedback process"
+              "Separate 31 CAT tests from 30 past papers"
             ],
             [
               "IMS",
               "Aundh, Deccan, Magarpatta, Pimpri",
               "Classroom and online options",
-              "Trial the branch teacher and weekly commute"
+              "Check the weekly class and review schedule"
             ],
             [
               "Tarkashastra",
               "JM Road; confirm CAT allocation at other branches",
               "Classroom/hybrid and online",
-              "City FAQ says no weekend CAT classes"
+              "Check weekday attendance and mentoring"
             ],
             [
               "T.I.M.E.",
-              "Deccan, Kothrud, Wakad",
+              "Kothrud and Wakad",
               "Local CAT directory; national course options",
               "Confirm current venue and local package"
             ]
@@ -5717,8 +5742,7 @@ module.exports = [
         "id": "career-launcher",
         "heading": "Career Launcher: a broad local network",
         "paragraphs": [
-          "Career Launcher’s directory and CAT page now agree on FC Road: offices 611-A and 611-B, sixth floor, Kushal Wallstreet; phone 8484820200. This replaces our earlier Land Square reference. Its displayed programme prices do not establish the final fee for a particular Pune classroom intake.",
-          "Our assessment: worth an enquiry when one of the listed areas fits your routine. Ask whether hybrid sessions and local doubt visits are included in the product you would buy. Check a demo with the assigned teacher rather than assuming national testimonials describe that branch."
+          "Call 8484820200 for the FC Road centre at Kushal Wallstreet. Both ₹36,500 and ₹39,500 cards show 30 full CAT tests. The ₹3,000 difference adds other-exam preparation, useful if you plan to sit several tests. Four mock interviews appear on a separate ₹79,999 card. Ask which package your branch offers."
         ],
         "links": [
           [
@@ -5739,8 +5763,8 @@ module.exports = [
         "id": "eql",
         "heading": "EQL Classes: test how feedback turns into practice",
         "paragraphs": [
-          "EQL lists CAT classroom preparation on FC Road, behind Taco Bell in Deccan Gymkhana, with online alternatives. Its CAT page describes sectional/full-length tests, mock analysis, mentoring and interview-stage support. Exact current fees, mock inventory, intake dates and teacher allocation were not established.",
-          "Our assessment: consider it if you want a local classroom and can verify the support process. Bring a weak mock to a demo or counselling session and ask for a concrete practice plan. Establish how doubts are handled between classes."
+          "EQL’s Deccan Gymkhana classroom course lists 40–100 lecture hours per month. At 100 hours over four weeks, that is 25 hours each week before independent practice. Ask for a sample calendar if you work full time.",
+          "The institute lists 31 CAT tests alongside 30 past papers. Repeaters should compare the years against papers they already know before choosing a test plan."
         ],
         "links": [
           [
@@ -5754,6 +5778,10 @@ module.exports = [
           [
             "Official EQL contact page",
             "https://eqlclasses.com/contact-us/"
+          ],
+          [
+            "EQL classroom details",
+            "https://eqlclasses.com/cat-classroom-course/"
           ]
         ]
       },
@@ -5761,8 +5789,7 @@ module.exports = [
         "id": "ims",
         "heading": "IMS: select the branch as carefully as the brand",
         "paragraphs": [
-          "IMS lists Aundh, Deccan, Magarpatta and Pimpri. Its main campaign now targets CAT 2027, while test-series cards retain 2026 labels. The two official pages disagree on Pimpri’s floor and office numbers; resolve this by phone before visiting. A current classroom quote and dated intake were not established.",
-          "Our assessment: shortlist a branch only after testing the journey and meeting the actual teacher. Published mentor names are not a promise of allocation to your batch. Ask how missed classes, recordings and mock reviews work in the specific package."
+          "IMS lists Deccan opposite Fergusson College Gate 1 (8291895022), Aundh, Magarpatta and Pimpri. If you study near FC Road, try the Deccan commute on a teaching day and ask how often you can review a mock with a mentor."
         ],
         "links": [
           [
@@ -5772,10 +5799,6 @@ module.exports = [
           [
             "Detailed IMS Pune profile",
             "/cat-coaching/pune/ims/"
-          ],
-          [
-            "Official Pune programme campaign",
-            "https://www.imsindia.com/campaign/cat-coaching-pune.html"
           ]
         ]
       },
@@ -5783,8 +5806,7 @@ module.exports = [
         "id": "tarkashastra",
         "heading": "Tarkashastra: resolve weekday availability before price",
         "paragraphs": [
-          "The CAT city FAQ says weekend CAT classes are not offered and points to a separate weekday online batch. It advertises a ₹5,000–₹65,000 range across different course types, not a confirmed current hybrid quote. The JM Road address is office 5, third floor, Bhosale Shinde Arcade, near Deccan Bus Stop.",
-          "Our assessment: investigate if weekday learning works for you. Ask for the exact exam-year product and live calendar; recorded hours are not live teaching hours. Older CAT 2025 prices should not be reused for a current classroom purchase."
+          "The Pune FAQ rules out weekend CAT classes. The 2027 comparison lists classroom access with hybrid enrolment and live teaching with hybrid and online plans. Self-paced students can pay extra for individual strategy sessions. Compare that total with the live option if you need regular guidance."
         ],
         "links": [
           [
@@ -5794,6 +5816,10 @@ module.exports = [
           [
             "Detailed Tarkashastra profile",
             "/cat-coaching/pune/tarkashastra/"
+          ],
+          [
+            "2027 format comparison",
+            "https://www.tarkashastra.co.in/cat-2027/"
           ]
         ]
       },
@@ -5801,13 +5827,12 @@ module.exports = [
         "id": "time",
         "heading": "T.I.M.E.: verify the local contract",
         "paragraphs": [
-          "The official directory’s indexed text lists Deccan, Kothrud and Wakad and phone 8956409830 / 9637568972 for Deccan. Direct retrieval redirects to a minimal page shell. The index may lag current operations, so confirm the venue and active CAT batch before travelling.",
-          "Our assessment: compare the branch timetable, teachers and doubt-session access. National mock totals and online-course prices do not establish local classroom inclusions. A current Pune quote and dated new intake were not established."
+          "T.I.M.E. lists Yash Elina off Karve Road in Kothrud and 257 Mankar Chowk in Wakad. For a shorter commute from western Pune, check which location runs your CAT batch and whether mock reviews require a second trip."
         ],
         "links": [
           [
-            "Official Pune directory",
-            "https://timecore.time4education.com/Pune"
+            "Official city directory",
+            "https://time4education.com/pune"
           ],
           [
             "Detailed T.I.M.E. profile",
@@ -5819,8 +5844,7 @@ module.exports = [
         "id": "fees",
         "heading": "Why there is no cheapest-to-costliest ranking",
         "paragraphs": [
-          "Comparable, current, tax-inclusive classroom quotes were not established for these five providers. A broad fee range cannot be treated as a specific purchase price, and a test series cannot be priced as though it includes full teaching.",
-          "Ask each shortlist for the same written fields: exam year, teaching mode, remaining live sessions, actual teachers, books, CAT mocks, other-exam mocks, feedback, recordings, interview support, tax, expiry and cancellation terms. Compare like-for-like packages only."
+          "Ask each branch for the total after tax, teaching hours, test access and interview support. Compare the cost of adding any missing services before choosing a package."
         ],
         "links": []
       },
@@ -5828,48 +5852,9 @@ module.exports = [
         "id": "choose",
         "heading": "Match the course to your stage of preparation",
         "paragraphs": [
-          "For late CAT 2026 revision, identify whether your bottleneck is concept coverage, question selection, speed or error review. Ask what work the provider can still deliver after you join. A large original course-hour figure is not a remaining timetable.",
-          "For a longer preparation cycle, test whether the weekly schedule leaves room for independent practice. Calculate travel for both teaching and extra doubt visits. A short journey with a usable timetable may be more practical than a larger advertised feature list.",
-          "At two demos, use the same unfamiliar topic and try fresh questions afterwards. Record what you understood and whether the teacher helped you correct mistakes. This is a personal fit check, not an objective provider ranking."
+          "Take one attempted mock to a demo. Ask the mentor to pick a question you should have skipped and explain how to recognise it sooner. Compare the feedback with what your own score report already tells you."
         ],
         "links": []
-      },
-      {
-        "id": "exam-year",
-        "heading": "Compare the target year before the headline price",
-        "paragraphs": [
-          "For CAT 2026 revision, ask what new teaching and feedback you can actually receive after joining. For CAT 2027, ask for a complete calendar and access period. A mock-only product, a recorded course and a classroom programme solve different needs.",
-          "The corrected centre address and mixed exam-year labels are reasons to get a dated written offer. Save the course name, location, timetable and inclusions with your receipt; a general webpage does not establish the individual purchase."
-        ],
-        "links": [],
-        "table": {
-          "headers": [
-            "Provider",
-            "Evidence to resolve before paying"
-          ],
-          "rows": [
-            [
-              "Career Launcher",
-              "Displayed offer versus final branch quote; current teaching room at FC Road"
-            ],
-            [
-              "EQL Classes",
-              "Fee, exact mock inventory and assigned teachers remain undisclosed"
-            ],
-            [
-              "IMS",
-              "2027 teaching versus older-year products; Pimpri floor discrepancy"
-            ],
-            [
-              "Tarkashastra",
-              "Broad fee range and weekday-only CAT FAQ need package-level confirmation"
-            ],
-            [
-              "T.I.M.E.",
-              "Indexed address needs direct confirmation; national features are not a local contract"
-            ]
-          ]
-        }
       },
       {
         "id": "related",
@@ -5905,12 +5890,8 @@ module.exports = [
         "a": "Its reviewed city FAQ says no and points to a separate weekday online batch; reconfirm before enrolment."
       },
       {
-        "q": "Are the published fees directly comparable?",
-        "a": "No. Equivalent current classroom quotes were not established, and the displayed Tarkashastra range spans different course types."
-      },
-      {
-        "q": "What changed in this Pune guide on 23 October 2026?",
-        "a": "Career Launcher’s FC Road location was corrected to Kushal Wallstreet. IMS’s main CAT 2027 offer was distinguished from older-year products, and its Pimpri address discrepancy was flagged."
+        "q": "Which Pune offer includes four mock interviews?",
+        "a": "Career Launcher lists four on its ₹79,999 card. Confirm the conditions and delivery mode before enrolling."
       }
     ]
   },
