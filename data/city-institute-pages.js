@@ -2018,28 +2018,24 @@ module.exports = [
     "slug": "cat-coaching/kolkata/ims",
     "title": "IMS Kolkata: CAT Branches, Mock Scope and Batch Checks",
     "section": "CAT coaching research",
-    "description": "IMS Kolkata contacts, CATapult Live workload, SimCAT product distinctions and current intake and fee limitations.",
-    "answer": "IMS lists CAT locations at Park Street, Gariahat and Salt Lake. Its campaign’s 110+ mocks combine SimCATs with other MBA-exam tests; a current local fee and dated intake were not established.",
-    "updated": "2026-11-02",
+    "description": "IMS Kolkata CAT centres, typical class size, doubt support, recordings and mock feedback at Park Street, Gariahat and Salt Lake.",
+    "answer": "IMS lists CAT at Park Street, Gariahat and Salt Lake. Its Kolkata FAQ describes classes of about 30 students, online and classroom doubt sessions and recordings for enrolled learners. Ask your branch for the actual group size and timetable.",
+    "updated": "2026-12-26",
     "verifiedResearch": true,
     "body": [
-      "Official sources reviewed on 2 November 2026. Advertised features are provider disclosures; seats, assigned teachers and outcomes have not been independently verified."
+      "Official Kolkata pages checked on 26 December 2026. Course features reflect provider descriptions. Confirm your start date, teaching team and total fee before enrolling."
     ],
     "sections": [
       {
         "id": "centres",
         "heading": "Three official CAT locations",
         "paragraphs": [
-          "The city directory and Kolkata campaign corroborate these addresses and primary contacts. Each is an enquiry point; confirm the teaching venue for your chosen intake."
+          "The IMS directory lists CAT at all three locations. Call the branch to confirm which room hosts your batch and when you can attend a free demo."
         ],
         "links": [
           [
-            "Official directory",
+            "IMS Kolkata directory and FAQs",
             "https://www.imsindia.com/center/kolkata/"
-          ],
-          [
-            "Kolkata campaign",
-            "https://www.imsindia.com/campaign/cat-coaching-kolkata.html"
           ]
         ],
         "table": {
@@ -2069,48 +2065,47 @@ module.exports = [
       },
       {
         "id": "course",
-        "heading": "What the campaign actually promises",
+        "heading": "What happens if you miss a class?",
         "paragraphs": [
-          "The campaign describes classroom, live-online, self-learning and test-series options. Its main CAT 2026 programme advertises 300+ coaching hours, 150 video hours, five individual online mentoring sessions and a mixed CAT/non-CAT mock package.",
-          "The self-learning block retains a CAT 2025 reference under a 2026 heading. Ask which exam year and access period apply. Original course hours do not establish how much live teaching remains after an November enrolment.",
-          "CATapult Live describes 50 classes plus workshops. Each class involves about 30 minutes of preparation, two live hours and 1.5 hours of follow-up videos: roughly four hours before further practice. This advertised workload is not a dated remaining timetable; request one before joining late."
+          "IMS describes recorded sessions for revision and doubt support through WhatsApp, Telegram, online sessions and in-person classes. If your shifts change, ask whether you can replay your own lesson and how soon it appears. Check the recording expiry and who responds to questions.",
+          "The city FAQ puts typical class size at about 30. Ask how many students have enrolled in your preferred slot and whether individual mentoring needs a separate appointment."
         ],
         "links": [
           [
-            "Official Kolkata programme descriptions",
-            "https://www.imsindia.com/campaign/cat-coaching-kolkata.html"
+            "IMS Kolkata directory and FAQs",
+            "https://www.imsindia.com/center/kolkata/"
           ]
         ]
       },
       {
         "id": "test-packages",
-        "heading": "SimCAT packages are not interchangeable",
+        "heading": "What to check in a SimCAT demo",
         "paragraphs": [
-          "The Kolkata campaign lists three 2026 test products. Its basic SimCAT card separates proctored and take-home tests; Plus adds other-exam coverage, while Comprehensive adds practice and workshops. Ask whether a classroom purchase includes the exact version you need."
+          "IMS describes full mocks, sectional drills, performance analysis and national benchmarking. The current city directory leaves the exact 2027 test count open. Ask for a dated release calendar before buying."
         ],
         "links": [
           [
-            "Official test-package cards",
-            "https://www.imsindia.com/campaign/cat-coaching-kolkata.html"
+            "IMS Kolkata directory and FAQs",
+            "https://www.imsindia.com/center/kolkata/"
           ]
         ],
         "table": {
           "headers": [
-            "Displayed product",
-            "Advertised differences"
+            "Feature",
+            "What to ask during the demo"
           ],
           "rows": [
             [
-              "SimCAT 2026",
-              "16 proctored and 25 take-home SimCATs; 30 section tests"
+              "Full mocks",
+              "How many are fresh CAT papers and how many cover other exams?"
             ],
             [
-              "SimCAT Plus 2026",
-              "40+ SimCATs, 70 other-exam mocks and ADMAT workshops"
+              "Section drills",
+              "Can I practise one weak topic after reviewing a mock?"
             ],
             [
-              "SimCAT Comprehensive 2026",
-              "Combined mock package plus 2,000+ practice questions and 12 e-Maximiser workshops"
+              "Mentoring",
+              "Will a teacher review my question choices and check the next attempt?"
             ]
           ]
         }
@@ -2160,8 +2155,8 @@ module.exports = [
     ],
     "faqs": [
       {
-        "q": "Are 110+ mocks all SimCATs?",
-        "a": "No. The campaign includes other MBA-exam mocks in that total."
+        "q": "Does IMS Kolkata guarantee a 30-student limit?",
+        "a": "The FAQ gives an approximate class size. Ask the branch for its maximum and the current headcount."
       },
       {
         "q": "Does a listed branch guarantee an open batch?",
@@ -2170,10 +2165,6 @@ module.exports = [
       {
         "q": "Which IMS package is enough for a repeater?",
         "a": "Choose around your missing support: tests alone may not include the individual feedback you need. Ask for the test inventory and a sample mentor review before deciding."
-      },
-      {
-        "q": "Is a two-hour live class the full study commitment?",
-        "a": "No. The campaign describes preparation and follow-up videos as well. Budget about four hours for that sequence before extra practice, subject to the actual purchased plan."
       }
     ]
   },
@@ -5537,12 +5528,12 @@ module.exports = [
     "slug": "cat-coaching/kolkata/career-launcher",
     "title": "Career Launcher Kolkata: CAT Centres, Courses and Fee Checks",
     "section": "CAT coaching research",
-    "description": "Career Launcher Kolkata centres, interview-preparation session limits, CAT package distinctions and unresolved local fees.",
-    "answer": "Career Launcher advertises CAT classroom, online and hybrid preparation in Kolkata. Its course cards contain different mock inventories; ask for the exact package and branch timetable before paying.",
-    "updated": "2026-11-02",
+    "description": "Compare Career Launcher Kolkata CAT mock counts, non-CAT sectionals, interview sessions and writing support across programme cards.",
+    "answer": "Career Launcher’s Kolkata offers list 30 full CAT mocks and 45 CAT sectionals. The cards differ in other-exam practice and interview support. Check which bundle your centre quotes.",
+    "updated": "2026-12-26",
     "verifiedResearch": true,
     "body": [
-      "Official sources reviewed on 2 November 2026. Advertised features are provider disclosures; seats, assigned teachers and outcomes have not been independently verified."
+      "Official Kolkata pages checked on 26 December 2026. Course features reflect provider descriptions. Confirm your start date, teaching team and total fee before enrolling."
     ],
     "sections": [
       {
@@ -5588,24 +5579,53 @@ module.exports = [
       },
       {
         "id": "course",
-        "heading": "Course scope and inconsistent totals",
+        "heading": "Which tests change between packages?",
         "paragraphs": [
-          "The city page advertises classroom, online and hybrid modes for CAT and other MBA exams, mentoring, printed material and interview preparation. Some course cards list 30 CAT mocks plus 70 non-CAT mocks; another lists 30 plus 82. These are different inventories, not a total to combine.",
-          "It also describes weekday and weekend options, but a dated new intake was not established. Request the named product, CAT-only test count, remaining sessions, doubt arrangements and interview-support eligibility."
+          "The offer with 82 other-exam mocks includes fewer other-exam sectionals than the 70-mock offer. If you need timed practice on one section, compare the sectional count and exam list before paying for a larger bundle.",
+          "The 82-mock offer also lists 75+ live CAT sessions, Telegram doubt support and three mock interviews. Race to 99 requires registration. Ask which sessions run at your chosen branch and which are online."
         ],
         "links": [
           [
             "Official course cards and format descriptions",
             "https://www.careerlauncher.com/kolkata/cat-coaching/"
           ]
-        ]
+        ],
+        "table": {
+          "headers": [
+            "Published test inventory",
+            "70 other-exam mocks",
+            "82 other-exam mocks"
+          ],
+          "rows": [
+            [
+              "Full CAT mocks",
+              "30",
+              "30"
+            ],
+            [
+              "CAT sectionals",
+              "45",
+              "45"
+            ],
+            [
+              "Other-exam sectionals",
+              "40",
+              "36"
+            ],
+            [
+              "Interview preparation",
+              "PDP planned, count unspecified",
+              "Three mock interviews listed"
+            ]
+          ]
+        }
       },
       {
         "id": "interview",
         "heading": "Interview preparation has a defined scope",
         "paragraphs": [
-          "The current Kolkata page includes a PDP offer with three mock interviews, recordings and feedback. It also lists ten knowledge sessions, ten PI/WAT/GD/SOP basics sessions, institute-specific form-filling sessions and limited credits for SOP and writing-analysis tools.",
-          "These are advertised product inclusions, not proof that every CAT classroom package includes them. Ask for eligibility, booking dates, mentor allocation and whether extra interviews or tool credits cost more. A public local price for this offer was not established."
+          "The dedicated PDP card describes three recorded mock interviews with feedback. It separately lists two group interviews, two case discussions and two group discussions. These group activities serve different purposes from individual interview practice.",
+          "The card advertises 10+ credits each for the SOP Builder and the writing analyser. Ask how many drafts a mentor reads personally and what extra reviews cost. The page does not establish a final local price or confirm that every course includes this support."
         ],
         "links": [
           [
