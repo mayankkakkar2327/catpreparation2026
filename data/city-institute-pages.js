@@ -2709,41 +2709,56 @@ module.exports = [
     "slug": "cat-coaching/ahmedabad/ekoching",
     "title": "Ekoching Ahmedabad: CAT Classes, Faculty and Contact",
     "section": "Ahmedabad CAT coaching research",
-    "description": "Review Ekoching Ahmedabad location, course durations and conflicting CAT mock counts before requesting a current fee and timetable.",
-    "answer": "Ekoching offers Ahmedabad classroom and online CAT preparation. Its official pages describe mentoring and mixed CAT/other-exam test packages; ask for the exact plan, exam year and final fee.",
+    "description": "Ekoching Ahmedabad CAT contacts for Vastrapur and Chandkheda, course lengths, timed practice and what the mock totals cover.",
+    "answer": "Ekoching lists Ahmedabad contacts in Vastrapur and Chandkheda. Its CAT page offers six-month, one-year and two-year courses. Call your preferred centre to check where the next CAT group meets.",
     "body": [
-      "Official sources reviewed on 26 October 2026. Advertised services are provider disclosures; seats, assigned teachers and outcomes have not been independently verified."
+      "Official sources checked on 27 December 2026. The institutes describe their own courses. Local seat availability and teaching assignments require confirmation."
     ],
     "sections": [
       {
         "id": "contact",
-        "heading": "Vastrapur contact details",
+        "heading": "Where to enquire in Ahmedabad",
         "paragraphs": [
-          "The official offline page lists 301, Sunrise Mall, near Mansi Circle, Vastrapur, Ahmedabad 380015. Contact 9974127618 or support@ekoching.com. Confirm the current classroom venue and visiting time directly.",
-          "The contact block lists 9 AM–9 PM daily. This is not a CAT class timetable or confirmation of round-the-clock facility access."
+          "Ekoching publishes daily contact hours of 9 am to 9 pm. Ask for the class timetable separately, especially if you need evening teaching in Chandkheda."
         ],
         "links": [
           [
-            "Official offline classes and contact",
-            "https://ekoching.com/Offline-Classes/"
+            "Official centre contacts",
+            "https://ekoching.com/contact/"
           ]
-        ]
+        ],
+        "table": {
+          "headers": [
+            "Centre",
+            "Address",
+            "Phone and email"
+          ],
+          "rows": [
+            [
+              "Vastrapur",
+              "301 Sunrise Mall, near Mansi Circle, Ahmedabad 380015",
+              "9974127618 · support@ekoching.com"
+            ],
+            [
+              "Chandkheda",
+              "A-502 Palladium Business Hub, opposite PVR Cinema, Visat–Gandhinagar Highway, Ahmedabad 380005",
+              "9023215989 · chandkheda@ekoching.com"
+            ]
+          ]
+        }
       },
       {
         "id": "course",
         "heading": "Advertised learning and support",
         "paragraphs": [
           "The CAT page contradicts itself: its feature list describes 100+ combined CAT/OMET mocks, but the FAQ calls them 100+ CAT mocks. We cannot establish a CAT-only count from this page. Request the exact purchased inventory.",
-          "The FAQ offers six-month, twelve-month and two-year course durations. These are format options, not dated open intakes. The general offline page separately advertises 35+ mocks, a doubt corner and reading-room/computer-lab access. Confirm eligibility and usable hours for your package."
+          "Ekoching separately advertises 500+ topic and sectional tests. These shorter exercises can help isolate a weakness. The algebra and geometry workshops ask students to attempt 30 questions in 30 minutes. Ask to see how teachers review skipped questions and errors afterwards.",
+          "The syllabus also covers NMAT, SNAP and XAT. If you are preparing for several exams, ask how many sessions cover their distinct question types and whether those sessions fit your chosen course length."
         ],
         "links": [
           [
             "Ahmedabad CAT course",
             "https://ekoching.com/cat-coaching-ahmedabad/"
-          ],
-          [
-            "General offline offerings",
-            "https://ekoching.com/Offline-Classes/"
           ]
         ]
       },
@@ -2764,7 +2779,7 @@ module.exports = [
         "id": "fees",
         "heading": "Details that need a written confirmation",
         "paragraphs": [
-          "No final classroom fee, current seat availability or exact CAT intake date was established. The batch-detail text refers to school-grade students and an undated next week, so it is not reliable evidence of a current CAT start date.",
+          "The reviewed pages did not confirm an all-inclusive classroom price, next CAT start date or seat count at either location.",
           "Obtain a dated quote identifying exam year, teaching format, taxes, materials, test inventory, mentor access, recordings, interview preparation and refund terms."
         ],
         "links": []
@@ -2807,9 +2822,13 @@ module.exports = [
       {
         "q": "Is a current classroom fee confirmed?",
         "a": "No final classroom quotation was established from the reviewed pages. Ask for a dated all-inclusive quote."
+      },
+      {
+        "q": "Can I attend CAT classes in Chandkheda?",
+        "a": "Ekoching lists the centre at Palladium Business Hub. Call 9023215989 for a dated CAT timetable before travelling."
       }
     ],
-    "updated": "2026-10-26",
+    "updated": "2026-12-27",
     "verifiedResearch": true
   },
   {
@@ -6028,12 +6047,12 @@ module.exports = [
     "slug": "cat-coaching/ahmedabad/time",
     "title": "T.I.M.E. Ahmedabad: CAT Centre, Support and Fee Checks",
     "section": "Ahmedabad CAT coaching research",
-    "description": "Review T.I.M.E. Ahmedabad’s official Navrangpura location evidence, advertised CAT support and the fees, teachers and dates still to confirm.",
-    "answer": "T.I.M.E.’s indexed official Ahmedabad page lists CAT/MBA preparation at Amarnath Business Centre in Navrangpura. Confirm the current teaching venue, intake and fee directly before visiting.",
-    "updated": "2026-10-26",
+    "description": "T.I.M.E. Ahmedabad CAT 2027 enquiries in Navrangpura and a comparison of national classroom and online AIMCAT and interview support.",
+    "answer": "T.I.M.E.’s national CAT 2027 tables list 55 AIMCATs for classroom study and 35 for the online option. The classroom table includes interview preparation. Ask Navrangpura which plan it offers and what the fee covers.",
+    "updated": "2026-12-27",
     "verifiedResearch": true,
     "body": [
-      "Official sources reviewed on 26 October 2026. Advertised services are provider disclosures; seats, assigned teachers and outcomes have not been independently verified."
+      "Official sources checked on 27 December 2026. The institutes describe their own courses. Local seat availability and teaching assignments require confirmation."
     ],
     "sections": [
       {
@@ -6041,7 +6060,7 @@ module.exports = [
         "heading": "Navrangpura location evidence",
         "paragraphs": [
           "The indexed official page lists office 308, third floor, ABC 2, Amarnath Business Centre, St Xaviers Road, above Sonalben Khakhrawala, Navrangpura, Ahmedabad 380009. Phones: 9256569990 / 7600881286. It displays info@time4education.com, a general contact address.",
-          "Direct page retrieval returned a minimal shell, while indexed official text retained the centre details. Index freshness cannot confirm today’s operations: call for the location pin and CAT classroom before travelling."
+          "Call before visiting to check the venue and time of your CAT class. The Ahmedabad directory also covers other exams."
         ],
         "links": [
           [
@@ -6052,16 +6071,50 @@ module.exports = [
       },
       {
         "id": "course",
-        "heading": "What the local page advertises",
+        "heading": "How the CAT 2027 plans compare",
         "paragraphs": [
-          "The directory lists CAT/MBA alongside CMAT, SNAP and other exams. It describes classroom and online learning, materials, full-length mocks, performance review, doubts and mentoring. Exact test counts and package entitlements were not established."
+          "The Ahmedabad directory lists CAT, CMAT and SNAP. The figures below come from the national CAT 2027 programme tables. Ask the centre to match your quote to a specific plan.",
+          "Both AIMCAT totals include self-administered tests. If you want timed practice with other candidates, ask how many have a scheduled window and which include a teacher-led review."
         ],
         "links": [
           [
             "Official local programme information",
             "https://time4education.com/Ahmedabad/"
+          ],
+          [
+            "National CAT 2027 comparison tables",
+            "https://time4education.com/landingpage_enquiry/cataind.html"
           ]
-        ]
+        ],
+        "table": {
+          "headers": [
+            "Feature",
+            "Classroom",
+            "Online"
+          ],
+          "rows": [
+            [
+              "AIMCATs including self-administered papers",
+              "55",
+              "35"
+            ],
+            [
+              "Classes",
+              "Ask the centre",
+              "240 online classes"
+            ],
+            [
+              "Study material",
+              "Printed material",
+              "E-books"
+            ],
+            [
+              "Group discussion, writing and interview support",
+              "Included",
+              "Optional"
+            ]
+          ]
+        }
       },
       {
         "id": "faculty",
@@ -6123,6 +6176,10 @@ module.exports = [
       {
         "q": "Does the indexed location confirm an open CAT batch?",
         "a": "No. Call to confirm the present venue, teaching schedule and seat availability."
+      },
+      {
+        "q": "How should I compare the cost of interview preparation?",
+        "a": "Ask for the online price with optional interview support added. Compare that total with the classroom quote and check how many personal interviews each includes."
       }
     ]
   }
