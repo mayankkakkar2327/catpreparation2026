@@ -3116,10 +3116,10 @@ module.exports = [
     "slug": "cat-coaching/bangalore/time",
     "title": "T.I.M.E. Bangalore: CAT Courses, Contacts and Fee Questions",
     "section": "Bengaluru CAT coaching research",
-    "description": "Review T.I.M.E. Bengaluru CAT 2027 contacts, AIMCAT scope, sectional practice levels and current fee, faculty and intake limitations.",
-    "answer": "T.I.M.E.’s Bengaluru campaign advertises classroom and live-online CAT 2027 preparation. Its published contacts cover eight city areas; obtain a branch-specific timetable and quotation.",
+    "description": "Compare T.I.M.E. Bengaluru CAT 2027 live and classroom coaching with the national online offer, including AIMCATs, interview support and materials.",
+    "answer": "T.I.M.E. lists 55 AIMCATs for the Bengaluru live online and classroom offer. Its separate national online table lists 35. Check the course name on your quote before comparing fees.",
     "body": [
-      "Official sources reviewed on 27 October 2026. Features are provider disclosures, not independently tested service guarantees. Confirm current intake, assigned teachers and the final quote directly."
+      "Official sources checked on 28 December 2026. The institutes describe their own programmes. Confirm the final fee, start date, seats and teachers with your chosen centre."
     ],
     "sections": [
       {
@@ -3179,14 +3179,58 @@ module.exports = [
         "id": "course",
         "heading": "Published CAT 2027 inclusions",
         "paragraphs": [
-          "The programme table lists 120 two-hour sessions, physical materials, in-person/online doubts and mentoring, GWPI support, 55 AIMCATs including self-administered tests, and 34 other-management-exam mocks. The campaign also names XAT, SNAP, NMAT, MAT and CMAT."
+          "The Bengaluru programme adds up to 240 scheduled teaching hours. The national online table counts classes without giving a length for each. Ask for a sample timetable before comparing the time commitment.",
+          "If you intend to take multiple exams, request the test schedule for each one. The 34 other-exam tests in the Bengaluru table cover a separate category from AIMCATs."
         ],
         "links": [
           [
             "Official course table",
             "https://time4education.com/landingpage_enquiry/catbangalore.html"
+          ],
+          [
+            "National CAT 2027 programme tables",
+            "https://time4education.com/landingpage_enquiry/cataind.html"
           ]
-        ]
+        ],
+        "table": {
+          "headers": [
+            "CAT 2027 feature",
+            "Bengaluru live online or classroom",
+            "National online offer"
+          ],
+          "rows": [
+            [
+              "Teaching",
+              "120 sessions of two hours",
+              "240 online classes, duration unspecified"
+            ],
+            [
+              "Materials",
+              "Printed",
+              "E-books"
+            ],
+            [
+              "AIMCATs including self-administered tests",
+              "55",
+              "35"
+            ],
+            [
+              "Other MBA exam tests",
+              "34",
+              "15"
+            ],
+            [
+              "Group discussion, writing and interview support",
+              "Included",
+              "Optional"
+            ],
+            [
+              "Doubts and mentoring",
+              "In person or online",
+              "Email, chat or Telegram groups"
+            ]
+          ]
+        }
       },
       {
         "id": "practice",
@@ -3207,7 +3251,7 @@ module.exports = [
         "heading": "Fees, faculty and batch dates",
         "paragraphs": [
           "A current branch fee, start date and named section-wise teaching roster were not established. Ask admissions for a dated, tax-inclusive quote and the teachers allocated to the chosen intake.",
-          "The campaign is labelled CAT 2027. A CAT 2026 student should ask specifically about remaining revision or mock support instead of assuming a full-course purchase fits the available time."
+          "If you need interview practice, ask for the online price with that option added and the number of personal interviews included in each quote."
         ],
         "links": []
       },
@@ -3253,19 +3297,23 @@ module.exports = [
       {
         "q": "Does the campaign promise 9,000 sectional tests?",
         "a": "No. The table specifies 9,000 questions. Ask for the number of tests, release calendar and access expiry separately."
+      },
+      {
+        "q": "Which T.I.M.E. online option lists interview preparation?",
+        "a": "The Bengaluru live online and classroom table includes it. The separate national online plan marks it optional."
       }
     ],
-    "updated": "2026-10-27",
+    "updated": "2026-12-28",
     "verifiedResearch": true
   },
   {
     "slug": "cat-coaching/bangalore/elite-iit",
     "title": "Elite IIT Bangalore: CAT Classes, Branches and Fees",
     "section": "Bengaluru CAT coaching research",
-    "description": "Compare Elite IIT Bengaluru CAT weekend and crash-course workloads, branch contacts, mock support and fees still requiring confirmation.",
-    "answer": "Elite IIT advertises Bengaluru classroom and online CAT preparation, with weekday, weekend and crash-course formats. Confirm a current CAT intake at your preferred branch before enrolling.",
+    "description": "Elite IIT Bengaluru CAT formats compared by weekend hours, online doubt support, mock reviews, batch limits and branch contacts.",
+    "answer": "Elite IIT advertises eight classroom hours across Saturday and Sunday, with Sunday mocks. Its live online format offers recordings and WhatsApp doubt support between classes. Confirm whether tests extend the weekend timetable.",
     "body": [
-      "Official sources reviewed on 27 October 2026. Features are provider disclosures, not independently tested service guarantees. Confirm current intake, assigned teachers and the final quote directly."
+      "Official sources checked on 28 December 2026. The institutes describe their own programmes. Confirm the final fee, start date, seats and teachers with your chosen centre."
     ],
     "sections": [
       {
@@ -3314,8 +3362,8 @@ module.exports = [
         "id": "course",
         "heading": "What its CAT page describes",
         "paragraphs": [
-          "The CAT page advertises QA, DILR and VARC, printed materials, mock analysis and interview preparation. It claims batches below 20; we have not independently counted a class.",
-          "It names Bhoomika B.N. and Usha S. among Quant faculty. A named current VARC/DILR roster and your actual teacher allocation remain unconfirmed."
+          "The course cards state a maximum of 20 students. The faculty section says fewer than 20. Ask how many students are registered for your slot and whether groups combine for reviews.",
+          "The page names Bhoomika B N and Usha S for maths. Ask who teaches each CAT section in your batch. The provider describes a personal error log, percentile tracking and a group walkthrough of mock questions. Ask for a sample error log and check whether you can discuss it individually."
         ],
         "links": [
           [
@@ -3328,16 +3376,43 @@ module.exports = [
         "id": "workload",
         "heading": "Compare the advertised weekly workload",
         "paragraphs": [
-          "The regular course advertises twice-weekly doubts and full mocks from month two. Weekend teaching is described as four hours each on Saturday and Sunday, with Sunday mocks and missed-class recordings.",
-          "The three-month crash course is described as strategy-focused, requiring 4+ hours of daily independent study, with daily mocks in the final four weeks. Those are provider expectations, not evidence that a new three-month intake can finish before your intended exam.",
-          "Ask whether Sunday tests sit inside or outside the advertised teaching hours. Get dated sessions and recording expiry in writing. Trial one week of the proposed workload before deciding whether it fits work or college."
+          "The crash course assumes at least four hours of independent work daily alongside classes. It focuses on strategy and selected topics. If you are learning algebra or reading comprehension from scratch, compare a regular class with a crash-course demo before committing."
         ],
         "links": [
           [
             "Official CAT format cards",
             "https://eliteiit.com/cat-coaching-bangalore/"
           ]
-        ]
+        ],
+        "table": {
+          "headers": [
+            "Format",
+            "Provider’s stated routine",
+            "Question for the demo"
+          ],
+          "rows": [
+            [
+              "Regular",
+              "Full mocks every fortnight from month two",
+              "Who checks recurring errors?"
+            ],
+            [
+              "Weekend",
+              "Four hours each day plus Sunday mock scheduling",
+              "When does Sunday finish?"
+            ],
+            [
+              "Live online",
+              "Recorded backup and WhatsApp doubts",
+              "How quickly can I get a worked solution?"
+            ],
+            [
+              "Three-month crash course",
+              "Daily mocks in the final four weeks",
+              "How much time is reserved for analysis?"
+            ]
+          ]
+        }
       },
       {
         "id": "fees",
@@ -3384,33 +3459,32 @@ module.exports = [
         "a": "No numeric current CAT quotation was established from the reviewed pages. Ask admissions for the exact course and batch price."
       },
       {
-        "q": "Is the under-20 batch claim independently verified?",
-        "a": "No. It is the provider’s published claim; confirm the actual CAT batch size at the demo."
+        "q": "Does Elite IIT guarantee fewer than 20 students?",
+        "a": "The batch cards allow up to 20. Ask the branch to confirm the limit in writing if a smaller group matters to you."
       },
       {
         "q": "What weekend workload does Elite IIT advertise?",
         "a": "Its CAT page describes four-hour sessions on both Saturday and Sunday. Confirm actual timings and whether mock tests require additional time."
       }
     ],
-    "updated": "2026-10-27",
+    "updated": "2026-12-28",
     "verifiedResearch": true
   },
   {
     "slug": "blog/best-cat-coaching-in-bangalore",
-    "title": "Best CAT Coaching in Bangalore: 5 Institutes Compared",
+    "title": "Best CAT Coaching in Bangalore for 2027 | 5 Institutes Compared",
     "section": "Bengaluru CAT coaching research",
-    "description": "Compare five Bengaluru CAT providers with current exam-year labels, mentor-role checks, weekday study demands and unresolved fees.",
-    "answer": "Five Bengaluru CAT coaching providers to investigate are IMS, Career Launcher, T.I.M.E., Elite IIT and Pratishtha Edu. Choose using the assigned teachers, travel time, feedback and written inclusions; this is an unranked shortlist.",
+    "description": "Compare five Bengaluru CAT providers by weekend hours, mock feedback, interview support, hybrid access and JP Nagar study space.",
+    "answer": "For weekend classes, check Elite IIT’s Sunday timetable. For live online teaching with interview support, compare T.I.M.E.’s Bengaluru offer. IMS advertises individual mentoring, Career Launcher offers hybrid access and Pratishtha Edu lists a JP Nagar library.",
     "body": [
-      "Official sources reviewed on 4 November 2026. Programme descriptions are provider disclosures; current seats, assigned teachers and outcomes have not been independently verified."
+      "Official sources checked on 28 December 2026. The institutes describe their own programmes. Confirm the final fee, start date, seats and teachers with your chosen centre."
     ],
     "sections": [
       {
         "id": "method",
         "heading": "How we selected these five",
         "paragraphs": [
-          "We reviewed official Bengaluru programme or centre information for five distinct brands. Branches are not counted as separate institutes. Existing IMS and Career Launcher listings provide background; their official city pages were rechecked for this comparison.",
-          "This is not an exhaustive list or an outcome-based ranking. We have not attended classes, audited results or tested support response times. Our suitability comments are questions to investigate, not guarantees. Current fees, teachers and intake availability require direct confirmation."
+          "We chose five distinct providers with official Bengaluru CAT information. We compared how students attend, practise, receive feedback and prepare for interviews. Branches count once. We found no comparable set of final fees or independently audited outcomes to support a numerical ranking."
         ],
         "links": []
       },
@@ -3421,41 +3495,35 @@ module.exports = [
         "links": [],
         "table": {
           "headers": [
-            "Provider",
-            "Local evidence",
-            "Published learning signal",
-            "Check before paying"
+            "Institute",
+            "Useful for",
+            "Ask before enrolling"
           ],
           "rows": [
             [
               "IMS",
-              "Multiple Bengaluru CAT centres",
-              "Classroom/online, tests and mentoring",
-              "2027 teaching versus 2026 tests; current venue"
+              "Individual mentoring",
+              "How often can I review a mock with a mentor?"
             ],
             [
               "Career Launcher",
-              "Bengaluru CAT page; Indiranagar centre",
-              "CAT and other MBA entrance preparation",
-              "CAT-specific roster and dated local intake"
+              "Online lessons with centre visits",
+              "Which Indiranagar sessions can I attend?"
             ],
             [
               "T.I.M.E.",
-              "Eight area contacts in city campaign",
-              "CAT 2027 classroom/live-online package",
-              "2026 versus 2027 product and test split"
+              "Live classes and interview preparation",
+              "Does my quote include 55 or 35 AIMCATs?"
             ],
             [
               "Elite IIT",
-              "Four branch contacts",
-              "Weekday/weekend/crash and online formats",
-              "Weekend workload, test time and active batch"
+              "Weekend study alongside work",
+              "Are Sunday tests inside the four hours?"
             ],
             [
               "Pratishtha Edu",
-              "Official JP Nagar CAT programme description",
-              "Classroom, mocks, mentoring and study space",
-              "Named teachers, fees and course specification"
+              "Quiet practice in JP Nagar",
+              "What library hours and fees apply?"
             ]
           ]
         }
@@ -3464,13 +3532,12 @@ module.exports = [
         "id": "ims",
         "heading": "IMS: compare the CAT branch, not just the brand",
         "paragraphs": [
-          "IMS’s current campaign labels its main teaching and self-learning courses CAT 2027, while separate SimCAT cards remain 2026. Its directory and campaign also disagree on Koramangala’s address; confirm the current venue before visiting.",
-          "Our assessment: shortlist a convenient CAT centre, then ask who teaches your batch and how often you can review a mock with a mentor. The city page also lists non-CAT centres, so check the course label before visiting."
+          "IMS describes one-to-one mentoring and progress tracking. Bring a mock where you ran out of time. Ask the mentor to identify one question worth skipping and agree on what to measure in the next test."
         ],
         "links": [
           [
             "Official city page",
-            "https://www.imsindia.com/center/bangalore/"
+            "https://imsindia.com/center/bangalore/"
           ],
           [
             "Detailed IMS local listing",
@@ -3482,8 +3549,7 @@ module.exports = [
         "id": "cl",
         "heading": "Career Launcher: inspect the local delivery",
         "paragraphs": [
-          "Career Launcher’s Indiranagar team page identifies a CAT/IPMAT mentor alongside law-focused colleagues. The same page displays no available batch product. That does not prove closure, but a current intake and assigned CAT roster need direct confirmation.",
-          "Our assessment: use the branch demo to assess the teaching you will actually receive. Ask for the section-wise roster, dated schedule, tests, missed-class policy and interview-preparation entitlement. A national faculty biography does not establish who teaches locally."
+          "Career Launcher describes hybrid learning as online classes with periodic centre access. Its Indiranagar page identifies B Varun as a CAT and IPMAT mentor. Ask who will handle your section and whether you can book local doubt sessions after work."
         ],
         "links": [
           [
@@ -3504,8 +3570,7 @@ module.exports = [
         "id": "time",
         "heading": "T.I.M.E.: match the package to your exam year",
         "paragraphs": [
-          "T.I.M.E.’s campaign remains CAT 2027. Its 55 AIMCAT total includes self-administered tests, and the sectional row describes 9,000 questions rather than 9,000 tests. Obtain the release calendar and review arrangements.",
-          "Our assessment: compare a sample analysis session, not just the number of tests. If targeting CAT 2026, ask what revision and feedback are still available rather than assuming a 2027 teaching schedule applies."
+          "The Bengaluru CAT 2027 table lists 120 two-hour sessions, 55 AIMCATs and interview support. A separate national online table lists 35 AIMCATs and optional interview support. Both totals include self-administered tests. Ask for the scheduled test dates if you want to sit mocks alongside other students."
         ],
         "links": [
           [
@@ -3515,6 +3580,10 @@ module.exports = [
           [
             "Detailed T.I.M.E. listing",
             "/cat-coaching/bangalore/time/"
+          ],
+          [
+            "National CAT 2027 programme tables",
+            "https://time4education.com/landingpage_enquiry/cataind.html"
           ]
         ]
       },
@@ -3522,8 +3591,7 @@ module.exports = [
         "id": "elite",
         "heading": "Elite IIT: test the promised classroom experience",
         "paragraphs": [
-          "Elite IIT advertises four-hour weekend sessions on both Saturday and Sunday, with Sunday mocks and recordings. Confirm whether tests add time beyond teaching, and verify the actual CAT batch and teachers at your chosen branch.",
-          "Our assessment: attend a demo with the assigned teachers and confirm an active CAT batch at your selected venue. Ask for the current mock platform, a sample feedback report and the total price."
+          "Elite IIT advertises four hours each Saturday and Sunday, with Sunday mocks. Its mock reviews include individual error logs and group discussions of questions. If your weekends are tight, ask for the end time on a test day and how to arrange individual help."
         ],
         "links": [
           [
@@ -3540,8 +3608,7 @@ module.exports = [
         "id": "pratishtha",
         "heading": "Pratishtha Edu: a JP Nagar option needing a detailed quote",
         "paragraphs": [
-          "Pratishtha Edu’s official CAT article describes classroom preparation in JP Nagar, regular mocks, mentoring, doubt sessions and access to its library for study. These are provider descriptions, not independently measured service levels.",
-          "We did not establish a current numeric fee, named CAT teacher roster, dated intake or exact test inventory. Our assessment: local students can investigate it through a CAT-specific demo, but should obtain those details before comparing its value with a fully specified package."
+          "Pratishtha Edu describes classroom teaching, doubt sessions and a JP Nagar library for revision and mock practice. If home study is difficult, visit during your preferred hours and check desk availability, computer access and any extra charge."
         ],
         "links": [
           [
@@ -3554,8 +3621,7 @@ module.exports = [
         "id": "fees",
         "heading": "Compare equivalent fees and remaining teaching",
         "paragraphs": [
-          "No equivalent current classroom quotations were established across all five. Request one dated quote per institute for the same exam year and mode. Include taxes, books, CAT mocks, other-exam mocks, recordings, mentoring, interview support, expiry and cancellation terms.",
-          "A full CAT 2027 course and a late CAT 2026 revision package solve different problems. For a late intake, ask how many live lessons remain and which earlier topics are available only as recordings."
+          "Ask for the total including tax, materials, tests and interview support. For a working student, a useful second figure is the number of live sessions you can actually attend. Check how long missed lessons remain available."
         ],
         "links": []
       },
@@ -3563,9 +3629,7 @@ module.exports = [
         "id": "travel",
         "heading": "Build a Bengaluru routine you can sustain",
         "paragraphs": [
-          "Trial the journey at the actual class time, including the return trip. A centre near work may be convenient on weekdays but awkward at weekends. A nearby option with accessible teachers may fit your routine better than a distant classroom chosen on brand alone.",
-          "Protect independent practice time. Weekend classes still need weekday review; online access is useful only when you can attend, practise and follow up on feedback consistently.",
-          "Compare the complete week, not attendance alone: classes, travel, assignments, timed tests and error review. Ask a provider to show a sample week before deciding whether its advertised content volume is usable alongside work or college."
+          "For example, two four-hour classes with a 45-minute journey each way take 11 hours across a weekend. A separate two-hour mock brings that to 13 hours before analysis. Ask whether the mock occupies class time before adding those hours."
         ],
         "links": []
       },
@@ -3637,11 +3701,11 @@ module.exports = [
         "a": "No. This is an unranked shortlist of distinct providers with official Bengaluru CAT information."
       },
       {
-        "q": "Can I compare a 2026 revision price with a 2027 full course?",
-        "a": "Only after accounting for different teaching, support and validity. Request equivalent specifications first."
+        "q": "How much time should I reserve for weekend CAT coaching?",
+        "a": "Elite IIT advertises eight teaching hours across two days. Add your travel, any separate mock and time to review mistakes. Other providers may use different schedules."
       }
     ],
-    "updated": "2026-11-04",
+    "updated": "2026-12-28",
     "verifiedResearch": true
   },
   {
